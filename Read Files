@@ -1,0 +1,24 @@
+# File Handling - Operations Part 1
+# Make sure sample.txt exists in the same folder
+
+with open("sample.txt", "r") as f:
+    print("\n--- Read only parts ---")
+    print(f.read(10))  # first 10 characters
+
+with open("sample.txt", "r") as f:
+    print("\n--- Read one line ---")
+    print(f.readline().strip())  # first line
+
+with open("sample.txt", "r") as f:
+    print("\n--- Read three lines ---")
+    for i in range(3):
+        print(f.readline().strip())
+
+with open("sample.txt", "r") as f:
+    print("\n--- Read all lines ---")
+    print(f.readlines())  # list of all lines
+
+with open("sample.txt", "r") as f:
+    print("\n--- Loop through lines ---")
+    for line in f:
+        print(line.strip())
